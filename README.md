@@ -1,4 +1,4 @@
-# Mapping Informal Settlements in Kabul with Deep Learning
+# Kabul Informal Settlements Segmentation (KISS) with Deep Learning
 
 This repository implements a semantic segmentation pipeline to classify Kabul city into three classes:
 
